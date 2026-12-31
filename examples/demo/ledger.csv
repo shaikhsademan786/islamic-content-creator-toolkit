@@ -1,0 +1,2 @@
+ledger_id,entry_type,source_id,draft_id,reference,status,checker,check_date,result,reviewer,review_date,evidence,notes
+LEDGER-001,draft_review,,TEST-DRAFT-001,TEST-QURAN-001|TEST-HADITH-001,verified,Test Checker,2026-01-02,pass,Test Reviewer,2026-01-03,TEST-EVIDENCE-001,Demo approval

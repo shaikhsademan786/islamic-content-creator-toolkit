@@ -66,6 +66,25 @@ source provenance:
 - No verified sample religious content.
 - No dependency manifest, build system, tests, or CI yet.
 
+## Phase 2 — Verification engine
+
+`tools/verify_tool.py` is a minimal, local-first CLI that checks source records,
+draft references, and the human-approval ledger before any content can leave
+DO NOT PUBLISH state. It uses the Python standard library only and never writes
+to its inputs, connects to the network, or publishes anything.
+
+Run it from Windows PowerShell:
+
+    python tools\verify_tool.py ^
+        --sources examples\demo\sources.csv ^
+        --draft examples\demo\draft.md ^
+        --ledger ledger\verification-ledger.csv ^
+        --draft-id TEST-DRAFT-001
+
+Exit code 0 means all checks passed; exit code 1 means DO NOT PUBLISH. The
+engine does not verify religious truth or authenticity — that remains with
+qualified human reviewers. Full details: docs/verification-engine.md.
+
 ## Roadmap summary
 
 1. Phase 0 — Governance and documentation (this stage).
