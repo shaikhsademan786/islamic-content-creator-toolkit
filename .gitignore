@@ -1,0 +1,44 @@
+# Secrets and credentials
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+config/secrets/
+
+# Local runtime data (the verification ledger CSV is tracked and must not be ignored)
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / web assets (if added later)
+node_modules/
+dist/
+build/
+
+# Editors and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local model caches and generated artifacts
+.models/
+.cache/
+output/
+exports/
+*.tmp

@@ -1,32 +1,82 @@
-Islamic Content Creator Toolkit
+# Islamic Content Creator Toolkit
 
 A free, open-source toolkit to help creators plan educational Islamic videos.
 
-Features
+## Project status
 
-- YouTube video planning
-- SEO title and description ideas
-- Hindi and English captions
-- Hashtag suggestions
+This project is in a **manual, documentation-first stage**. It currently contains governance
+and policy documentation, templates, and an empty verification ledger. No software, CLI, AI
+feature, cloud backend, or user interface has been built yet.
+
+No release has been made, and no public distribution of religious content should occur until
+the verification workflow described below is followed.
+
+## What this toolkit is for
+
+Planning and producing educational Islamic video content with human review and verified
+source provenance:
+
+- Content briefs and series planning
 - Script planning
-- Content review checklist
+- Caption and SEO planning (titles, descriptions, hashtags)
+- Source and reference recording
+- Verification review before publication
+- Export for manual publishing
 
-Responsible Content
+## Core principles
 
-Always verify Quran quotations, translations, Hadith references, and scholarly statements using reliable sources and qualified scholars.
+1. **Manual verification before AI automation.** Any AI assistance comes after a manual,
+   verifiable source workflow exists, and AI output is never treated as a verified source.
+2. **Deterministic checks before model confidence.** Source references are resolved against a
+   curated corpus by code or documented manual steps, not by an AI model's memory.
+3. **Local-first, CLI-first, single-user.** Data stays on the user's device by default.
+   There is no cloud backend, no user accounts, and no automated publishing system.
+4. **No public release without human review and provenance.** Religious content is never
+   published from this toolkit unless every Quran quotation, Hadith reference, translation,
+   and scholarly statement is verified against a reliable source and recorded with evidence.
+5. **Strict DO NOT PUBLISH state.** Unverified, AI-drafted, or incomplete content carries an
+   explicit status that prevents export for publication until human review passes.
+6. **No fatwas or religious rulings.** This toolkit plans and drafts educational content. It
+   does not issue legal, ritual, theological, or financial rulings, and it must not present
+   AI-generated material as an authoritative ruling.
+7. **Never fabricate citations, grades, or claims.** Quotations, translations, Hadith
+   authenticity grades, and scholarly attributions require reliable references.
 
-AI-generated content must not be presented as an authoritative religious ruling or fatwa.
+## Current contents
 
-Project Status
+- `README.md` — project overview, principles, status, and roadmap
+- `CONTRIBUTING.md` — contribution workflow and standards
+- `SECURITY.md` — security expectations, reporting, secrets, and data protection
+- `.gitignore` — local runtime data, secrets, caches, and build outputs
+- `policies/source-policy.md` — sourcing rules for Quran, Hadith, and translations
+- `policies/verification-policy.md` — verification workflow, states, and records
+- `policies/publication-policy.md` — publication gate and responsibilities
+- `templates/content-draft-template.md` — draft planning template
+- `templates/source-record-template.md` — source record template
+- `templates/verification-checklist.md` — pre-publication checklist
+- `ledger/README.md` — how to use the verification ledger
+- `ledger/verification-ledger.csv` — empty ledger header only (no verified content yet)
 
-This project is currently in its documentation stage. Features will be developed gradually.
+## What is intentionally absent
 
-Contributions
+- No `LICENSE` file yet. A license will be added only with your explicit approval.
+- No AI chat interface.
+- No cloud backend or multi-user service.
+- No automated publishing system.
+- No verified sample religious content.
+- No dependency manifest, build system, tests, or CI yet.
 
-Suggestions and contributions are welcome. Please explain your changes and use reliable references for religious content.
+## Roadmap summary
 
-Maintainer
+1. Phase 0 — Governance and documentation (this stage).
+2. Phase 1 — Manual verification workflow using templates and the ledger.
+3. Phase 2 — Local CLI core with deterministic citation checks.
+4. Phase 3 — Optional AI drafting behind an abstraction (never replacing verification).
+5. Phase 4 — Local user interface for browsing, review, and export.
+
+## Maintainer
 
 GitHub: https://github.com/shaikhsademan786
 
-This is an independent community project.
+This is an independent community project. AI-generated content must not be presented as an
+authoritative religious ruling or fatwa.
