@@ -1,0 +1,4 @@
+video_id,title,publish_date,views,watch_time_hours,subscribers_gained,likes,comments,impressions,ctr_percent,avg_view_duration_sec,is_shorts,notes
+TEST-VIDEO-001,TEST-VIDEO-001 — Synthetic Test Video,2026-01-10,1200,7.5,12,60,12,25000,4.20,90,false,first test
+TEST-VIDEO-002,TEST-VIDEO-002 — Another Synthetic Test,2026-01-15,3500,21.0,30,140,25,80000,3.80,105,true,shorts test
+TEST-VIDEO-003,TEST-VIDEO-003 — Third Synthetic Test,2026-01-20,250,1.25,2,8,1,5000,1.50,45,false,third test

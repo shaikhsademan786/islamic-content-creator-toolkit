@@ -1,0 +1,3 @@
+source_id,source_type,collection,reference,arabic_text_ref,translation_id,translator,edition,publisher,url,retrieved_at,content_hash,verification_status,reviewer,reviewed_at,evidence,metadata_status,metadata_last_updated
+TEST-QURAN-001,quran,TEST-COLLECTION,2:255,TEST-ARABIC-001,TEST-TRANS-001,Test Translator,TEST-EDITION,Test Publisher,https://example.test/quran/2:255,2026-01-01,abc123def456,verified,Test Reviewer,2026-01-02,TEST-EVIDENCE-001,reviewed,2026-01-03
+TEST-HADITH-001,hadith,Test Collection,Book 1 Hadith 1,,TEST-TRANS-002,Test Translator,TEST-EDITION,Test Publisher,https://example.test/hadith/1,2026-01-01,789xyz012,verified,Test Reviewer,2026-01-02,TEST-EVIDENCE-002,submitted,2026-01-03
